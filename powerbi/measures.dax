@@ -1,0 +1,13 @@
+Income = DIVIDE(SUM('Cash Flow'[Income Cents]), 100)
+
+Expenses = DIVIDE(SUM('Cash Flow'[Expense Cents]), 100)
+
+Budget = DIVIDE(SUM('Cash Flow'[Budget Cents]), 100)
+
+Net Cash Flow = [Income] - [Expenses]
+
+Budget Variance = [Budget] - [Expenses]
+
+Savings Ratio = DIVIDE([Net Cash Flow], [Income])
+
+Category Expenses = IF(SELECTEDVALUE('Cash Flow'[Category]) = "Income", BLANK(), [Expenses])

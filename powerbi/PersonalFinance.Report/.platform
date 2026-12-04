@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "PersonalFinance"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9d094796-994a-56f8-b4c6-2848304a314e"
+  }
+}

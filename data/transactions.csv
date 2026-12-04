@@ -1,0 +1,473 @@
+transaction_id,date,description,kind,amount
+T00001,2025-01-01,Payroll deposit,income,2200.00
+T00002,2025-01-15,Payroll deposit,income,2200.00
+T00003,2025-01-18,Internal savings transfer,transfer,300.00
+T00004,2025-01-01,Apartment rent,expense,1350.00
+T00005,2025-01-04,Grocery store,expense,81.83
+T00006,2025-01-09,Grocery store,expense,81.83
+T00007,2025-01-19,Grocery store,expense,61.37
+T00008,2025-01-24,Neighborhood market,expense,40.91
+T00009,2025-01-09,Neighborhood market,expense,40.91
+T00010,2025-01-20,Neighborhood market,expense,143.21
+T00011,2025-01-27,Grocery store,expense,20.45
+T00012,2025-01-26,Grocery store,expense,20.51
+T00013,2025-01-04,Transit pass,expense,65.69
+T00014,2025-01-05,Transit pass,expense,54.74
+T00015,2025-01-13,Parking garage,expense,32.84
+T00016,2025-01-10,Fuel station,expense,43.79
+T00017,2025-01-25,Transit pass,expense,65.69
+T00018,2025-01-19,Fuel station,expense,21.92
+T00019,2025-01-28,Phone bill,expense,139.77
+T00020,2025-01-21,Internet bill,expense,39.93
+T00021,2025-01-20,Electric bill,expense,99.85
+T00022,2025-01-10,Restaurant,expense,8.23
+T00023,2025-01-22,Restaurant,expense,32.92
+T00024,2025-01-07,Restaurant,expense,41.15
+T00025,2025-01-13,Coffee shop,expense,16.46
+T00026,2025-01-23,Restaurant,expense,32.92
+T00027,2025-01-24,Pizza place,expense,16.46
+T00028,2025-01-22,Coffee shop,expense,57.64
+T00029,2025-01-14,Clothing store,expense,28.70
+T00030,2025-01-22,Online shop,expense,38.27
+T00031,2025-01-23,Clothing store,expense,28.70
+T00032,2025-01-28,Online shop,expense,76.55
+T00033,2025-01-14,Clinic,expense,12.73
+T00034,2025-01-04,Pharmacy,expense,76.41
+T00035,2025-01-14,Cinema,expense,32.23
+T00036,2025-01-06,Cinema,expense,21.48
+T00037,2025-01-06,Streaming subscription,expense,42.98
+T00038,2025-01-20,Miscellaneous purchase,expense,36.60
+T00039,2025-01-13,Miscellaneous purchase,expense,51.26
+T00040,2025-02-01,Payroll deposit,income,2200.00
+T00041,2025-02-15,Payroll deposit,income,2200.00
+T00042,2025-02-18,Internal savings transfer,transfer,300.00
+T00043,2025-02-01,Apartment rent,expense,1350.00
+T00044,2025-02-21,Neighborhood market,expense,9.36
+T00045,2025-02-18,Neighborhood market,expense,18.73
+T00046,2025-02-19,Grocery store,expense,28.09
+T00047,2025-02-23,Grocery store,expense,28.09
+T00048,2025-02-23,Neighborhood market,expense,65.56
+T00049,2025-02-26,Neighborhood market,expense,18.73
+T00050,2025-02-05,Neighborhood market,expense,65.56
+T00051,2025-02-15,Grocery store,expense,65.61
+T00052,2025-02-13,Fuel station,expense,54.97
+T00053,2025-02-19,Parking garage,expense,32.98
+T00054,2025-02-02,Parking garage,expense,21.99
+T00055,2025-02-12,Transit pass,expense,54.97
+T00056,2025-02-02,Fuel station,expense,43.98
+T00057,2025-02-13,Transit pass,expense,33.01
+T00058,2025-02-25,Internet bill,expense,85.85
+T00059,2025-02-28,Electric bill,expense,42.92
+T00060,2025-02-26,Phone bill,expense,42.93
+T00061,2025-02-24,Restaurant,expense,18.83
+T00062,2025-02-14,Pizza place,expense,50.23
+T00063,2025-02-22,Restaurant,expense,18.83
+T00064,2025-02-16,Pizza place,expense,31.39
+T00065,2025-02-16,Coffee shop,expense,43.95
+T00066,2025-02-09,Coffee shop,expense,25.11
+T00067,2025-02-04,Restaurant,expense,25.16
+T00068,2025-02-24,Online shop,expense,38.67
+T00069,2025-02-09,Online shop,expense,38.67
+T00070,2025-02-03,Clothing store,expense,9.66
+T00071,2025-02-04,Online shop,expense,19.36
+T00072,2025-02-19,Pharmacy,expense,61.96
+T00073,2025-02-25,Clinic,expense,30.98
+T00074,2025-02-05,Streaming subscription,expense,25.89
+T00075,2025-02-23,Cinema,expense,22.66
+T00076,2025-02-13,Cinema,expense,12.96
+T00077,2025-02-03,Miscellaneous purchase,expense,23.44
+T00078,2025-02-25,Miscellaneous purchase,expense,46.89
+T00079,2025-03-01,Payroll deposit,income,2200.00
+T00080,2025-03-15,Payroll deposit,income,2200.00
+T00081,2025-03-21,Freelance income,income,185.80
+T00082,2025-03-18,Internal savings transfer,transfer,300.00
+T00083,2025-03-01,Apartment rent,expense,1350.00
+T00084,2025-03-16,Grocery store,expense,65.78
+T00085,2025-03-03,Grocery store,expense,24.66
+T00086,2025-03-04,Grocery store,expense,57.56
+T00087,2025-03-07,Neighborhood market,expense,24.66
+T00088,2025-03-17,Neighborhood market,expense,41.11
+T00089,2025-03-08,Neighborhood market,expense,65.78
+T00090,2025-03-03,Grocery store,expense,32.89
+T00091,2025-03-14,Grocery store,expense,16.48
+T00092,2025-03-08,Transit pass,expense,46.51
+T00093,2025-03-08,Fuel station,expense,74.42
+T00094,2025-03-20,Parking garage,expense,46.51
+T00095,2025-03-19,Fuel station,expense,65.12
+T00096,2025-03-25,Transit pass,expense,74.42
+T00097,2025-03-03,Fuel station,expense,27.95
+T00098,2025-03-07,Electric bill,expense,111.18
+T00099,2025-03-21,Electric bill,expense,37.06
+T00100,2025-03-23,Electric bill,expense,74.13
+T00101,2025-03-23,Pizza place,expense,23.15
+T00102,2025-03-12,Coffee shop,expense,5.78
+T00103,2025-03-10,Restaurant,expense,11.57
+T00104,2025-03-06,Pizza place,expense,40.52
+T00105,2025-03-22,Restaurant,expense,34.73
+T00106,2025-03-16,Restaurant,expense,28.94
+T00107,2025-03-26,Coffee shop,expense,23.19
+T00108,2025-03-06,Clothing store,expense,16.16
+T00109,2025-03-04,Online shop,expense,16.16
+T00110,2025-03-13,Clothing store,expense,32.32
+T00111,2025-03-07,Clothing store,expense,40.40
+T00112,2025-03-23,Clinic,expense,113.08
+T00113,2025-03-23,Pharmacy,expense,22.62
+T00114,2025-03-05,Streaming subscription,expense,29.41
+T00115,2025-03-10,Cinema,expense,49.02
+T00116,2025-03-21,Streaming subscription,expense,19.61
+T00117,2025-03-18,Miscellaneous purchase,expense,38.40
+T00118,2025-03-10,Miscellaneous purchase,expense,48.02
+T00119,2025-04-01,Payroll deposit,income,2200.00
+T00120,2025-04-15,Payroll deposit,income,2200.00
+T00121,2025-04-18,Internal savings transfer,transfer,300.00
+T00122,2025-04-01,Apartment rent,expense,1350.00
+T00123,2025-04-19,Grocery store,expense,15.20
+T00124,2025-04-05,Grocery store,expense,15.20
+T00125,2025-04-24,Grocery store,expense,91.20
+T00126,2025-04-19,Grocery store,expense,45.60
+T00127,2025-04-28,Neighborhood market,expense,76.00
+T00128,2025-04-20,Grocery store,expense,45.60
+T00129,2025-04-15,Grocery store,expense,121.60
+T00130,2025-04-03,Neighborhood market,expense,106.43
+T00131,2025-04-26,Parking garage,expense,9.83
+T00132,2025-04-15,Parking garage,expense,59.03
+T00133,2025-04-25,Fuel station,expense,39.35
+T00134,2025-04-09,Fuel station,expense,39.35
+T00135,2025-04-27,Fuel station,expense,19.67
+T00136,2025-04-15,Fuel station,expense,59.08
+T00137,2025-04-10,Electric bill,expense,57.48
+T00138,2025-04-27,Phone bill,expense,67.06
+T00139,2025-04-05,Internet bill,expense,38.33
+T00140,2025-04-09,Coffee shop,expense,46.54
+T00141,2025-04-23,Coffee shop,expense,23.27
+T00142,2025-04-14,Restaurant,expense,23.27
+T00143,2025-04-10,Coffee shop,expense,46.54
+T00144,2025-04-26,Restaurant,expense,34.90
+T00145,2025-04-13,Pizza place,expense,29.08
+T00146,2025-04-18,Restaurant,expense,23.29
+T00147,2025-04-07,Clothing store,expense,77.19
+T00148,2025-04-03,Online shop,expense,12.86
+T00149,2025-04-21,Clothing store,expense,25.73
+T00150,2025-04-13,Clothing store,expense,64.33
+T00151,2025-04-20,Pharmacy,expense,23.35
+T00152,2025-04-10,Pharmacy,expense,81.75
+T00153,2025-04-15,Streaming subscription,expense,7.81
+T00154,2025-04-23,Cinema,expense,31.25
+T00155,2025-04-21,Cinema,expense,46.90
+T00156,2025-04-18,Miscellaneous purchase,expense,23.88
+T00157,2025-04-23,Miscellaneous purchase,expense,59.70
+T00158,2025-05-01,Payroll deposit,income,2200.00
+T00159,2025-05-15,Payroll deposit,income,2200.00
+T00160,2025-05-18,Internal savings transfer,transfer,300.00
+T00161,2025-05-01,Apartment rent,expense,1350.00
+T00162,2025-05-11,Neighborhood market,expense,38.75
+T00163,2025-05-08,Neighborhood market,expense,51.67
+T00164,2025-05-27,Neighborhood market,expense,90.42
+T00165,2025-05-16,Neighborhood market,expense,90.42
+T00166,2025-05-16,Grocery store,expense,38.75
+T00167,2025-05-18,Neighborhood market,expense,64.59
+T00168,2025-05-27,Grocery store,expense,90.42
+T00169,2025-05-23,Grocery store,expense,12.96
+T00170,2025-05-06,Fuel station,expense,50.91
+T00171,2025-05-03,Fuel station,expense,16.97
+T00172,2025-05-17,Parking garage,expense,33.94
+T00173,2025-05-26,Fuel station,expense,42.43
+T00174,2025-05-16,Transit pass,expense,33.94
+T00175,2025-05-22,Parking garage,expense,33.97
+T00176,2025-05-09,Electric bill,expense,52.52
+T00177,2025-05-22,Phone bill,expense,60.02
+T00178,2025-05-02,Electric bill,expense,52.54
+T00179,2025-05-06,Restaurant,expense,28.67
+T00180,2025-05-23,Pizza place,expense,21.50
+T00181,2025-05-19,Pizza place,expense,57.35
+T00182,2025-05-12,Restaurant,expense,7.16
+T00183,2025-05-21,Pizza place,expense,28.67
+T00184,2025-05-18,Restaurant,expense,14.33
+T00185,2025-05-28,Pizza place,expense,57.40
+T00186,2025-05-26,Online shop,expense,19.24
+T00187,2025-05-28,Clothing store,expense,51.31
+T00188,2025-05-26,Clothing store,expense,51.31
+T00189,2025-05-22,Online shop,expense,32.08
+T00190,2025-05-09,Clinic,expense,26.46
+T00191,2025-05-12,Clinic,expense,66.18
+T00192,2025-05-09,Cinema,expense,23.90
+T00193,2025-05-24,Streaming subscription,expense,35.86
+T00194,2025-05-24,Streaming subscription,expense,35.87
+T00195,2025-05-19,Miscellaneous purchase,expense,28.06
+T00196,2025-05-15,Miscellaneous purchase,expense,24.06
+T00197,2025-06-01,Payroll deposit,income,2200.00
+T00198,2025-06-15,Payroll deposit,income,2200.00
+T00199,2025-06-21,Freelance income,income,217.77
+T00200,2025-06-18,Internal savings transfer,transfer,300.00
+T00201,2025-06-01,Apartment rent,expense,1350.00
+T00202,2025-06-19,Grocery store,expense,12.83
+T00203,2025-06-17,Grocery store,expense,89.83
+T00204,2025-06-10,Neighborhood market,expense,102.67
+T00205,2025-06-17,Grocery store,expense,12.83
+T00206,2025-06-14,Neighborhood market,expense,77.00
+T00207,2025-06-23,Neighborhood market,expense,64.16
+T00208,2025-06-25,Grocery store,expense,89.83
+T00209,2025-06-28,Neighborhood market,expense,89.87
+T00210,2025-06-16,Fuel station,expense,15.40
+T00211,2025-06-03,Transit pass,expense,107.80
+T00212,2025-06-14,Transit pass,expense,15.40
+T00213,2025-06-08,Transit pass,expense,30.80
+T00214,2025-06-12,Transit pass,expense,107.80
+T00215,2025-06-26,Transit pass,expense,46.22
+T00216,2025-06-17,Electric bill,expense,88.70
+T00217,2025-06-25,Phone bill,expense,63.35
+T00218,2025-06-03,Internet bill,expense,25.35
+T00219,2025-06-09,Coffee shop,expense,18.15
+T00220,2025-06-17,Pizza place,expense,9.07
+T00221,2025-06-05,Pizza place,expense,9.07
+T00222,2025-06-08,Restaurant,expense,36.31
+T00223,2025-06-24,Restaurant,expense,36.31
+T00224,2025-06-26,Restaurant,expense,9.07
+T00225,2025-06-07,Pizza place,expense,27.27
+T00226,2025-06-20,Online shop,expense,28.66
+T00227,2025-06-11,Clothing store,expense,43.00
+T00228,2025-06-14,Online shop,expense,71.67
+T00229,2025-06-04,Online shop,expense,28.68
+T00230,2025-06-27,Pharmacy,expense,56.67
+T00231,2025-06-13,Clinic,expense,22.68
+T00232,2025-06-15,Cinema,expense,18.55
+T00233,2025-06-05,Cinema,expense,55.65
+T00234,2025-06-13,Cinema,expense,9.28
+T00235,2025-06-25,Miscellaneous purchase,expense,60.11
+T00236,2025-06-21,Miscellaneous purchase,expense,25.77
+T00237,2025-07-01,Payroll deposit,income,2200.00
+T00238,2025-07-15,Payroll deposit,income,2200.00
+T00239,2025-07-18,Internal savings transfer,transfer,300.00
+T00240,2025-07-01,Apartment rent,expense,1350.00
+T00241,2025-07-20,Neighborhood market,expense,61.40
+T00242,2025-07-12,Grocery store,expense,73.68
+T00243,2025-07-17,Neighborhood market,expense,49.12
+T00244,2025-07-07,Neighborhood market,expense,24.56
+T00245,2025-07-08,Neighborhood market,expense,61.40
+T00246,2025-07-27,Neighborhood market,expense,98.24
+T00247,2025-07-12,Neighborhood market,expense,49.12
+T00248,2025-07-21,Neighborhood market,expense,98.25
+T00249,2025-07-24,Transit pass,expense,35.82
+T00250,2025-07-22,Parking garage,expense,17.91
+T00251,2025-07-17,Transit pass,expense,35.82
+T00252,2025-07-27,Fuel station,expense,62.70
+T00253,2025-07-04,Transit pass,expense,71.65
+T00254,2025-07-09,Transit pass,expense,35.86
+T00255,2025-07-19,Phone bill,expense,62.68
+T00256,2025-07-13,Internet bill,expense,75.21
+T00257,2025-07-25,Phone bill,expense,100.30
+T00258,2025-07-12,Coffee shop,expense,38.46
+T00259,2025-07-25,Pizza place,expense,24.04
+T00260,2025-07-26,Pizza place,expense,24.04
+T00261,2025-07-07,Coffee shop,expense,24.04
+T00262,2025-07-08,Pizza place,expense,19.23
+T00263,2025-07-17,Restaurant,expense,9.61
+T00264,2025-07-25,Pizza place,expense,19.26
+T00265,2025-07-09,Clothing store,expense,66.68
+T00266,2025-07-07,Clothing store,expense,26.67
+T00267,2025-07-02,Online shop,expense,53.34
+T00268,2025-07-10,Online shop,expense,66.69
+T00269,2025-07-22,Clinic,expense,91.57
+T00270,2025-07-05,Pharmacy,expense,54.95
+T00271,2025-07-12,Streaming subscription,expense,26.29
+T00272,2025-07-03,Cinema,expense,26.29
+T00273,2025-07-17,Streaming subscription,expense,26.31
+T00274,2025-07-04,Miscellaneous purchase,expense,42.89
+T00275,2025-07-06,Miscellaneous purchase,expense,49.02
+T00276,2025-08-01,Payroll deposit,income,2200.00
+T00277,2025-08-15,Payroll deposit,income,2200.00
+T00278,2025-08-18,Internal savings transfer,transfer,300.00
+T00279,2025-08-01,Apartment rent,expense,1350.00
+T00280,2025-08-11,Grocery store,expense,23.55
+T00281,2025-08-21,Grocery store,expense,82.42
+T00282,2025-08-26,Grocery store,expense,47.10
+T00283,2025-08-22,Grocery store,expense,82.42
+T00284,2025-08-10,Grocery store,expense,94.20
+T00285,2025-08-07,Grocery store,expense,94.20
+T00286,2025-08-07,Grocery store,expense,58.87
+T00287,2025-08-07,Grocery store,expense,82.45
+T00288,2025-08-24,Transit pass,expense,66.85
+T00289,2025-08-04,Parking garage,expense,41.78
+T00290,2025-08-09,Transit pass,expense,8.35
+T00291,2025-08-27,Parking garage,expense,33.42
+T00292,2025-08-20,Parking garage,expense,41.78
+T00293,2025-08-27,Fuel station,expense,41.81
+T00294,2025-08-28,Electric bill,expense,66.33
+T00295,2025-08-04,Electric bill,expense,49.75
+T00296,2025-08-07,Internet bill,expense,82.92
+T00297,2025-08-18,Pizza place,expense,23.99
+T00298,2025-08-17,Restaurant,expense,38.39
+T00299,2025-08-04,Pizza place,expense,9.59
+T00300,2025-08-03,Restaurant,expense,38.39
+T00301,2025-08-25,Restaurant,expense,23.99
+T00302,2025-08-21,Restaurant,expense,33.59
+T00303,2025-08-02,Coffee shop,expense,24.04
+T00304,2025-08-17,Clothing store,expense,12.96
+T00305,2025-08-10,Online shop,expense,64.82
+T00306,2025-08-20,Clothing store,expense,12.96
+T00307,2025-08-22,Clothing store,expense,38.90
+T00308,2025-08-15,Clinic,expense,83.49
+T00309,2025-08-12,Pharmacy,expense,62.63
+T00310,2025-08-11,Cinema,expense,26.79
+T00311,2025-08-28,Streaming subscription,expense,31.26
+T00312,2025-08-16,Streaming subscription,expense,35.73
+T00313,2025-08-26,Miscellaneous purchase,expense,48.94
+T00314,2025-08-18,Miscellaneous purchase,expense,16.32
+T00315,2025-09-01,Payroll deposit,income,2200.00
+T00316,2025-09-15,Payroll deposit,income,2200.00
+T00317,2025-09-21,Freelance income,income,365.50
+T00318,2025-09-18,Internal savings transfer,transfer,300.00
+T00319,2025-09-01,Apartment rent,expense,1350.00
+T00320,2025-09-16,Neighborhood market,expense,43.34
+T00321,2025-09-05,Grocery store,expense,57.78
+T00322,2025-09-22,Grocery store,expense,57.78
+T00323,2025-09-24,Grocery store,expense,7.22
+T00324,2025-09-11,Grocery store,expense,28.89
+T00325,2025-09-19,Neighborhood market,expense,36.11
+T00326,2025-09-04,Grocery store,expense,21.67
+T00327,2025-09-28,Grocery store,expense,36.15
+T00328,2025-09-28,Transit pass,expense,16.21
+T00329,2025-09-17,Fuel station,expense,24.32
+T00330,2025-09-16,Parking garage,expense,64.86
+T00331,2025-09-06,Transit pass,expense,40.54
+T00332,2025-09-08,Parking garage,expense,40.54
+T00333,2025-09-18,Parking garage,expense,56.78
+T00334,2025-09-12,Phone bill,expense,37.96
+T00335,2025-09-10,Electric bill,expense,94.91
+T00336,2025-09-11,Phone bill,expense,132.89
+T00337,2025-09-16,Restaurant,expense,26.89
+T00338,2025-09-08,Pizza place,expense,10.08
+T00339,2025-09-09,Pizza place,expense,26.89
+T00340,2025-09-14,Coffee shop,expense,26.89
+T00341,2025-09-26,Restaurant,expense,20.16
+T00342,2025-09-03,Restaurant,expense,20.16
+T00343,2025-09-25,Restaurant,expense,23.55
+T00344,2025-09-03,Online shop,expense,51.23
+T00345,2025-09-18,Clothing store,expense,51.23
+T00346,2025-09-05,Clothing store,expense,21.95
+T00347,2025-09-05,Clothing store,expense,58.58
+T00348,2025-09-22,Pharmacy,expense,21.80
+T00349,2025-09-04,Clinic,expense,50.88
+T00350,2025-09-22,Streaming subscription,expense,24.93
+T00351,2025-09-12,Cinema,expense,29.92
+T00352,2025-09-12,Cinema,expense,34.93
+T00353,2025-09-09,Miscellaneous purchase,expense,31.51
+T00354,2025-09-09,Miscellaneous purchase,expense,63.04
+T00355,2025-10-01,Payroll deposit,income,2200.00
+T00356,2025-10-15,Payroll deposit,income,2200.00
+T00357,2025-10-18,Internal savings transfer,transfer,300.00
+T00358,2025-10-01,Apartment rent,expense,1350.00
+T00359,2025-10-11,Neighborhood market,expense,36.78
+T00360,2025-10-13,Neighborhood market,expense,147.12
+T00361,2025-10-06,Grocery store,expense,55.17
+T00362,2025-10-18,Neighborhood market,expense,91.95
+T00363,2025-10-20,Grocery store,expense,18.39
+T00364,2025-10-07,Grocery store,expense,18.39
+T00365,2025-10-04,Neighborhood market,expense,110.34
+T00366,2025-10-21,Grocery store,expense,18.41
+T00367,2025-10-23,Fuel station,expense,22.69
+T00368,2025-10-27,Transit pass,expense,30.25
+T00369,2025-10-11,Parking garage,expense,60.50
+T00370,2025-10-19,Fuel station,expense,37.81
+T00371,2025-10-04,Transit pass,expense,60.50
+T00372,2025-10-13,Parking garage,expense,37.84
+T00373,2025-10-11,Electric bill,expense,63.16
+T00374,2025-10-14,Internet bill,expense,45.12
+T00375,2025-10-05,Electric bill,expense,72.20
+T00376,2025-10-20,Pizza place,expense,33.01
+T00377,2025-10-26,Pizza place,expense,27.50
+T00378,2025-10-03,Pizza place,expense,27.50
+T00379,2025-10-25,Restaurant,expense,5.50
+T00380,2025-10-28,Restaurant,expense,38.51
+T00381,2025-10-26,Coffee shop,expense,27.50
+T00382,2025-10-21,Restaurant,expense,5.53
+T00383,2025-10-22,Online shop,expense,36.72
+T00384,2025-10-11,Clothing store,expense,45.90
+T00385,2025-10-03,Clothing store,expense,27.54
+T00386,2025-10-25,Online shop,expense,18.37
+T00387,2025-10-25,Clinic,expense,35.65
+T00388,2025-10-07,Pharmacy,expense,42.79
+T00389,2025-10-10,Cinema,expense,23.86
+T00390,2025-10-27,Cinema,expense,19.88
+T00391,2025-10-25,Cinema,expense,11.95
+T00392,2025-10-06,Miscellaneous purchase,expense,72.77
+T00393,2025-10-23,Miscellaneous purchase,expense,18.20
+T00394,2025-11-01,Payroll deposit,income,2200.00
+T00395,2025-11-15,Payroll deposit,income,2200.00
+T00396,2025-11-18,Internal savings transfer,transfer,300.00
+T00397,2025-11-01,Apartment rent,expense,1350.00
+T00398,2025-11-05,Grocery store,expense,12.63
+T00399,2025-11-17,Grocery store,expense,63.18
+T00400,2025-11-21,Neighborhood market,expense,25.27
+T00401,2025-11-21,Grocery store,expense,101.09
+T00402,2025-11-22,Grocery store,expense,75.81
+T00403,2025-11-22,Neighborhood market,expense,63.18
+T00404,2025-11-24,Neighborhood market,expense,88.45
+T00405,2025-11-22,Neighborhood market,expense,75.85
+T00406,2025-11-09,Parking garage,expense,9.62
+T00407,2025-11-06,Transit pass,expense,9.62
+T00408,2025-11-16,Transit pass,expense,48.13
+T00409,2025-11-23,Parking garage,expense,77.01
+T00410,2025-11-24,Parking garage,expense,19.25
+T00411,2025-11-15,Parking garage,expense,19.29
+T00412,2025-11-28,Internet bill,expense,61.40
+T00413,2025-11-21,Internet bill,expense,143.27
+T00414,2025-11-10,Electric bill,expense,40.94
+T00415,2025-11-19,Pizza place,expense,21.47
+T00416,2025-11-13,Coffee shop,expense,42.94
+T00417,2025-11-14,Restaurant,expense,42.94
+T00418,2025-11-08,Coffee shop,expense,21.47
+T00419,2025-11-28,Restaurant,expense,32.20
+T00420,2025-11-04,Pizza place,expense,10.73
+T00421,2025-11-08,Pizza place,expense,32.23
+T00422,2025-11-06,Online shop,expense,14.63
+T00423,2025-11-04,Online shop,expense,14.63
+T00424,2025-11-20,Online shop,expense,87.81
+T00425,2025-11-28,Online shop,expense,58.55
+T00426,2025-11-10,Pharmacy,expense,72.60
+T00427,2025-11-06,Clinic,expense,24.20
+T00428,2025-11-02,Cinema,expense,30.22
+T00429,2025-11-27,Streaming subscription,expense,15.11
+T00430,2025-11-20,Cinema,expense,45.34
+T00431,2025-11-06,Miscellaneous purchase,expense,41.31
+T00432,2025-11-18,Miscellaneous purchase,expense,8.27
+T00433,2025-12-01,Payroll deposit,income,2200.00
+T00434,2025-12-15,Payroll deposit,income,2200.00
+T00435,2025-12-21,Freelance income,income,394.33
+T00436,2025-12-18,Internal savings transfer,transfer,300.00
+T00437,2025-12-01,Apartment rent,expense,1350.00
+T00438,2025-12-03,Neighborhood market,expense,69.39
+T00439,2025-12-14,Neighborhood market,expense,23.13
+T00440,2025-12-23,Grocery store,expense,92.52
+T00441,2025-12-17,Neighborhood market,expense,46.26
+T00442,2025-12-04,Grocery store,expense,11.56
+T00443,2025-12-12,Grocery store,expense,57.82
+T00444,2025-12-04,Grocery store,expense,92.52
+T00445,2025-12-10,Neighborhood market,expense,11.59
+T00446,2025-12-15,Transit pass,expense,40.92
+T00447,2025-12-09,Transit pass,expense,65.47
+T00448,2025-12-12,Transit pass,expense,57.29
+T00449,2025-12-14,Transit pass,expense,16.36
+T00450,2025-12-25,Fuel station,expense,16.36
+T00451,2025-12-12,Transit pass,expense,32.76
+T00452,2025-12-23,Internet bill,expense,65.15
+T00453,2025-12-04,Electric bill,expense,78.18
+T00454,2025-12-28,Electric bill,expense,39.11
+T00455,2025-12-13,Pizza place,expense,9.53
+T00456,2025-12-26,Restaurant,expense,28.61
+T00457,2025-12-25,Coffee shop,expense,14.30
+T00458,2025-12-11,Pizza place,expense,4.76
+T00459,2025-12-11,Restaurant,expense,28.61
+T00460,2025-12-05,Pizza place,expense,9.53
+T00461,2025-12-18,Coffee shop,expense,33.41
+T00462,2025-12-19,Clothing store,expense,48.53
+T00463,2025-12-05,Clothing store,expense,24.26
+T00464,2025-12-20,Online shop,expense,12.13
+T00465,2025-12-27,Clothing store,expense,36.41
+T00466,2025-12-02,Pharmacy,expense,22.76
+T00467,2025-12-10,Clinic,expense,113.82
+T00468,2025-12-06,Cinema,expense,58.27
+T00469,2025-12-04,Streaming subscription,expense,9.71
+T00470,2025-12-25,Streaming subscription,expense,29.15
+T00471,2025-12-15,Miscellaneous purchase,expense,19.48
+T00472,2025-12-12,Miscellaneous purchase,expense,34.09

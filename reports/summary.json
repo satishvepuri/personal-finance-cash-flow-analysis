@@ -1,0 +1,14 @@
+{
+  "dataset": "synthetic",
+  "transactions": 472,
+  "expense_transactions": 432,
+  "excluded_transfers": 12,
+  "months": 12,
+  "budget_allocations": 108,
+  "income": 53963.4,
+  "expenses": 34372.63,
+  "net_cash_flow": 19590.77,
+  "budget": 33960.0,
+  "budget_variance": -412.63,
+  "savings_ratio": 0.36303809619112215
+}

@@ -1,0 +1,17 @@
+{
+  "name": "FinanceBase",
+  "dataColors": [
+    "#166D79",
+    "#D77949",
+    "#4C83B6",
+    "#9B77AA",
+    "#669E78",
+    "#DBB058",
+    "#64748B",
+    "#B05B66",
+    "#7895A0"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#182D40",
+  "tableAccent": "#166D79"
+}

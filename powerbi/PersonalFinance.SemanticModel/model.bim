@@ -1,0 +1,126 @@
+{
+  "name": "PersonalFinance",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Cash Flow",
+        "lineageTag": "c4a9952a-c30e-510b-9e24-fae60a003062",
+        "columns": [
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "lineageTag": "ed354f85-353a-525a-b2d9-7296125f4ac0"
+          },
+          {
+            "name": "Category",
+            "dataType": "string",
+            "sourceColumn": "Category",
+            "summarizeBy": "none",
+            "lineageTag": "cf5f91a6-aeeb-57c4-b41b-6b7eacc0b474"
+          },
+          {
+            "name": "Income Cents",
+            "dataType": "int64",
+            "sourceColumn": "Income Cents",
+            "summarizeBy": "none",
+            "lineageTag": "3b28cd5e-a217-5b70-a0bf-e0b2b8c1e138",
+            "isHidden": true
+          },
+          {
+            "name": "Expense Cents",
+            "dataType": "int64",
+            "sourceColumn": "Expense Cents",
+            "summarizeBy": "none",
+            "lineageTag": "3194b234-a2c6-5c43-86cd-3adb867f92d6",
+            "isHidden": true
+          },
+          {
+            "name": "Budget Cents",
+            "dataType": "int64",
+            "sourceColumn": "Budget Cents",
+            "summarizeBy": "none",
+            "lineageTag": "5be041d7-f637-5611-88be-0714e39da34d",
+            "isHidden": true
+          }
+        ],
+        "measures": [
+          {
+            "name": "Income",
+            "expression": "DIVIDE(SUM('Cash Flow'[Income Cents]), 100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "lineageTag": "ed4844f0-893c-5d11-9c80-17c875a0b0a3"
+          },
+          {
+            "name": "Expenses",
+            "expression": "DIVIDE(SUM('Cash Flow'[Expense Cents]), 100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "lineageTag": "6cfaf15f-dee6-55e6-9930-5fed4b985537"
+          },
+          {
+            "name": "Budget",
+            "expression": "DIVIDE(SUM('Cash Flow'[Budget Cents]), 100)",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "lineageTag": "e660b445-31a6-577b-b122-2287c21f37b7"
+          },
+          {
+            "name": "Net Cash Flow",
+            "expression": "[Income] - [Expenses]",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "lineageTag": "d0201f94-6416-58bc-9c0b-cd4ab937b712"
+          },
+          {
+            "name": "Budget Variance",
+            "expression": "[Budget] - [Expenses]",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "lineageTag": "9bfc8d61-64e6-535a-a3ab-48fd07e5d4c1"
+          },
+          {
+            "name": "Savings Ratio",
+            "expression": "DIVIDE([Net Cash Flow], [Income])",
+            "formatString": "0.0%",
+            "lineageTag": "8899e1ec-6b3c-5ee1-93e7-3732eeaf32d9"
+          },
+          {
+            "name": "Category Expenses",
+            "expression": "IF(SELECTEDVALUE('Cash Flow'[Category]) = \"Income\", BLANK(), [Expenses])",
+            "formatString": "$#,0.00;($#,0.00);$0.00",
+            "lineageTag": "81ac7380-2cc2-5fe4-9049-bfe786067401"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Cash Flow",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [Month = text, Category = text, #\"Income Cents\" = Int64.Type, #\"Expense Cents\" = Int64.Type, #\"Budget Cents\" = Int64.Type], {",
+                "    {\"2025-01\", \"Dining\", 0, 20578, 18000},\n    {\"2025-01\", \"Entertainment\", 0, 9669, 7500},\n    {\"2025-01\", \"Groceries\", 0, 49102, 42000},\n    {\"2025-01\", \"Health\", 0, 8914, 11000},\n    {\"2025-01\", \"Housing\", 0, 135000, 135000},\n    {\"2025-01\", \"Income\", 440000, 0, 0},\n    {\"2025-01\", \"Other\", 0, 8786, 7500},\n    {\"2025-01\", \"Shopping\", 0, 17222, 16000},\n    {\"2025-01\", \"Transport\", 0, 28467, 25000},\n    {\"2025-01\", \"Utilities\", 0, 27955, 21000},\n    {\"2025-02\", \"Dining\", 0, 21350, 18000},\n    {\"2025-02\", \"Entertainment\", 0, 6151, 7500},\n    {\"2025-02\", \"Groceries\", 0, 29973, 42000},\n    {\"2025-02\", \"Health\", 0, 9294, 11000},\n    {\"2025-02\", \"Housing\", 0, 135000, 135000},\n    {\"2025-02\", \"Income\", 440000, 0, 0},\n    {\"2025-02\", \"Other\", 0, 7033, 7500},\n    {\"2025-02\", \"Shopping\", 0, 10636, 16000},\n    {\"2025-02\", \"Transport\", 0, 24190, 25000},\n    {\"2025-02\", \"Utilities\", 0, 17170, 21000},\n    {\"2025-03\", \"Dining\", 0, 16788, 18000},\n    {\"2025-03\", \"Entertainment\", 0, 9804, 7500},\n    {\"2025-03\", \"Groceries\", 0, 32892, 42000},\n    {\"2025-03\", \"Health\", 0, 13570, 11000},\n    {\"2025-03\", \"Housing\", 0, 135000, 135000},\n    {\"2025-03\", \"Income\", 458580, 0, 0},\n    {\"2025-03\", \"Other\", 0, 8642, 7500},\n    {\"2025-03\", \"Shopping\", 0, 10504, 16000},\n    {\"2025-03\", \"Transport\", 0, 33493, 25000},\n    {\"2025-03\", \"Utilities\", 0, 22237, 21000},\n    {\"2025-04\", \"Dining\", 0, 22689, 18000},\n    {\"2025-04\", \"Entertainment\", 0, 8596, 7500},\n    {\"2025-04\", \"Groceries\", 0, 51683, 42000},\n    {\"2025-04\", \"Health\", 0, 10510, 11000},\n    {\"2025-04\", \"Housing\", 0, 135000, 135000},\n    {\"2025-04\", \"Income\", 440000, 0, 0},\n    {\"2025-04\", \"Other\", 0, 8358, 7500},\n    {\"2025-04\", \"Shopping\", 0, 18011, 16000},\n    {\"2025-04\", \"Transport\", 0, 22631, 25000},\n    {\"2025-04\", \"Utilities\", 0, 16287, 21000},\n    {\"2025-05\", \"Dining\", 0, 21508, 18000},\n    {\"2025-05\", \"Entertainment\", 0, 9563, 7500},\n    {\"2025-05\", \"Groceries\", 0, 47798, 42000},\n    {\"2025-05\", \"Health\", 0, 9264, 11000},\n    {\"2025-05\", \"Housing\", 0, 135000, 135000},\n    {\"2025-05\", \"Income\", 440000, 0, 0},\n    {\"2025-05\", \"Other\", 0, 5212, 7500},\n    {\"2025-05\", \"Shopping\", 0, 15394, 16000},\n    {\"2025-05\", \"Transport\", 0, 21216, 25000},\n    {\"2025-05\", \"Utilities\", 0, 16508, 21000},\n    {\"2025-06\", \"Dining\", 0, 14525, 18000},\n    {\"2025-06\", \"Entertainment\", 0, 8348, 7500},\n    {\"2025-06\", \"Groceries\", 0, 53902, 42000},\n    {\"2025-06\", \"Health\", 0, 7935, 11000},\n    {\"2025-06\", \"Housing\", 0, 135000, 135000},\n    {\"2025-06\", \"Income\", 461777, 0, 0},\n    {\"2025-06\", \"Other\", 0, 8588, 7500},\n    {\"2025-06\", \"Shopping\", 0, 17201, 16000},\n    {\"2025-06\", \"Transport\", 0, 32342, 25000},\n    {\"2025-06\", \"Utilities\", 0, 17740, 21000},\n    {\"2025-07\", \"Dining\", 0, 15868, 18000},\n    {\"2025-07\", \"Entertainment\", 0, 7889, 7500},\n    {\"2025-07\", \"Groceries\", 0, 51577, 42000},\n    {\"2025-07\", \"Health\", 0, 14652, 11000},\n    {\"2025-07\", \"Housing\", 0, 135000, 135000},\n    {\"2025-07\", \"Income\", 440000, 0, 0},\n    {\"2025-07\", \"Other\", 0, 9191, 7500},\n    {\"2025-07\", \"Shopping\", 0, 21338, 16000},\n    {\"2025-07\", \"Transport\", 0, 25976, 25000},\n    {\"2025-07\", \"Utilities\", 0, 23819, 21000},\n    {\"2025-08\", \"Dining\", 0, 19198, 18000},\n    {\"2025-08\", \"Entertainment\", 0, 9378, 7500},\n    {\"2025-08\", \"Groceries\", 0, 56521, 42000},\n    {\"2025-08\", \"Health\", 0, 14612, 11000},\n    {\"2025-08\", \"Housing\", 0, 135000, 135000},\n    {\"2025-08\", \"Income\", 440000, 0, 0},\n    {\"2025-08\", \"Other\", 0, 6526, 7500},\n    {\"2025-08\", \"Shopping\", 0, 12964, 16000},\n    {\"2025-08\", \"Transport\", 0, 23399, 25000},\n    {\"2025-08\", \"Utilities\", 0, 19900, 21000},\n    {\"2025-09\", \"Dining\", 0, 15462, 18000},\n    {\"2025-09\", \"Entertainment\", 0, 8978, 7500},\n    {\"2025-09\", \"Groceries\", 0, 28894, 42000},\n    {\"2025-09\", \"Health\", 0, 7268, 11000},\n    {\"2025-09\", \"Housing\", 0, 135000, 135000},\n    {\"2025-09\", \"Income\", 476550, 0, 0},\n    {\"2025-09\", \"Other\", 0, 9455, 7500},\n    {\"2025-09\", \"Shopping\", 0, 18299, 16000},\n    {\"2025-09\", \"Transport\", 0, 24325, 25000},\n    {\"2025-09\", \"Utilities\", 0, 26576, 21000},\n    {\"2025-10\", \"Dining\", 0, 16505, 18000},\n    {\"2025-10\", \"Entertainment\", 0, 5569, 7500},\n    {\"2025-10\", \"Groceries\", 0, 49655, 42000},\n    {\"2025-10\", \"Health\", 0, 7844, 11000},\n    {\"2025-10\", \"Housing\", 0, 135000, 135000},\n    {\"2025-10\", \"Income\", 440000, 0, 0},\n    {\"2025-10\", \"Other\", 0, 9097, 7500},\n    {\"2025-10\", \"Shopping\", 0, 12853, 16000},\n    {\"2025-10\", \"Transport\", 0, 24959, 25000},\n    {\"2025-10\", \"Utilities\", 0, 18048, 21000},\n    {\"2025-11\", \"Dining\", 0, 20398, 18000},\n    {\"2025-11\", \"Entertainment\", 0, 9067, 7500},\n    {\"2025-11\", \"Groceries\", 0, 50546, 42000},\n    {\"2025-11\", \"Health\", 0, 9680, 11000},\n    {\"2025-11\", \"Housing\", 0, 135000, 135000},\n    {\"2025-11\", \"Income\", 440000, 0, 0},\n    {\"2025-11\", \"Other\", 0, 4958, 7500},\n    {\"2025-11\", \"Shopping\", 0, 17562, 16000},\n    {\"2025-11\", \"Transport\", 0, 18292, 25000},\n    {\"2025-11\", \"Utilities\", 0, 24561, 21000},\n    {\"2025-12\", \"Dining\", 0, 12875, 18000},\n    {\"2025-12\", \"Entertainment\", 0, 9713, 7500},\n    {\"2025-12\", \"Groceries\", 0, 40479, 42000},\n    {\"2025-12\", \"Health\", 0, 13658, 11000},\n    {\"2025-12\", \"Housing\", 0, 135000, 135000},\n    {\"2025-12\", \"Income\", 479433, 0, 0},\n    {\"2025-12\", \"Other\", 0, 5357, 7500},\n    {\"2025-12\", \"Shopping\", 0, 12133, 16000},\n    {\"2025-12\", \"Transport\", 0, 22916, 25000},\n    {\"2025-12\", \"Utilities\", 0, 18244, 21000}",
+                "    })",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Cash Flow\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ]
+  }
+}
