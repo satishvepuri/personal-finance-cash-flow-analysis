@@ -1,6 +1,6 @@
-# Personal Finance and Cash Flow Analysis
+﻿# Personal Finance and Cash Flow Analysis
 
-A reproducible portfolio project for analyzing fictional personal finances with Python, Pandas, SQL, PostgreSQL and Power BI. No paid APIs, cloud subscriptions or real banking data required.
+A financial analytics application for analyzing fictional personal finances with Python, Pandas, SQL, PostgreSQL and Power BI. No paid APIs, cloud subscriptions or real banking data required.
 
 ## What it does
 
@@ -91,12 +91,3 @@ If Desktop rejects the generated project metadata, use the included `reports/cat
 ## Data and limitations
 
 The dataset is generated deterministically with a fixed random seed; it is not real customer data or evidence of financial outcomes. Description rules are deliberately transparent and limited: ambiguous or unknown merchants are categorized as Other; no machine-learning accuracy is claimed. Refunds, account balances, multiple currencies, credit-card reconciliation, tax advice and investment recommendations are outside scope. Do not place real financial records or database secrets in Git.
-
-## Publish to GitHub
-
-After extracting the ZIP, run `powershell -NoProfile -ExecutionPolicy Bypass -File .\publish.ps1` from this directory. Uses the existing authenticated GitHub CLI for `satishvepuri`, creates a private repo, pushes main and compares the local commit with the remote SHA. It never force-pushes, and stops if a conflicting repository already exists. Requires Git and GitHub CLI.
-
-## Resume alignment
-
-- **Python, SQL, Pandas, PostgreSQL:** validated transaction records, rule-based expense categories, monthly cash flows, and actual-to-budget comparison.
-- **Power BI:** authored editable report and semantic model showing income trends, expense breakdowns, savings ratios, and monthly budget variances. Complete the Desktop opening/refresh check before describing it as a tested Power BI dashboard in interviews.
